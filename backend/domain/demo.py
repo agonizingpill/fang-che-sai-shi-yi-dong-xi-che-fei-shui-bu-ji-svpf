@@ -2,6 +2,7 @@ from domain.wash_bays_model import wash_bays
 from domain.water_checks_model import water_checks
 from domain.overflow_cards_model import overflow_cards
 from domain.water_handoffs_model import water_handoffs
+from domain.demo_turbidity import build_turbidity_fixtures
 
 FIXTURES = [
     (wash_bays, [{'code': 'BAY-P', 'tarp': 'LINER-07', 'rated_l': 240, 'rubber_intact': True},
@@ -234,3 +235,5 @@ FIXTURES = [
   'empty_code': 'EMP-09',
   'receiver': '壶门卫生组'}]),
 ]
+
+FIXTURES.extend(build_turbidity_fixtures())
